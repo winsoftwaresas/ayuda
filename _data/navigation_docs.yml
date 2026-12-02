@@ -172,15 +172,15 @@
   - 16_04_requests
   - 16_05_orders
 
+- title: AM-IA
+  docs:
+  - 18_01_introduction
+  - 18_02_responsible_evaluation
+  - 18_03_asset_technology_evaluation
+
 - title: Administración
   docs:
   - 17_01_administration
   - 17_02_default_values
   - 17_03_users
   - 17_04_list_of_reports
-
-- title: AM-IA
-  docs:
-  - 18_01_introduction
-  - 18_02_responsible_evaluation
-  - 18_03_asset_technology_evaluation
