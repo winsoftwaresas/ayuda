@@ -28,7 +28,7 @@ Para poder ingresar a la configuración de **AMsi** , el Administrador debe cono
   path:""
   css_class:""
   number:""
-  filename:"15_54.png"
+  filename:"15_55.png"
   alt:"AMsi - Inicio"
 %}
 
@@ -42,7 +42,7 @@ La ventana de Menú Principal del Usuario Administrador muestra las transaccione
   path:""
   css_class:""
   number:""
-  filename:"15_55.png"
+  filename:"15_56.png"
   alt:"AMsi - Menú Principal"
 %}
 
@@ -66,7 +66,7 @@ Una vez se ingrese con los datos del usuario administrador, se debe dar clic a e
   path:""
   css_class:""
   number:""
-  filename:"15_56.png"
+  filename:"15_57.png"
   alt:"AMsi - Configuración"
 %}
 
@@ -76,7 +76,7 @@ Los componentes de la ventana de Configuración General son los que se muestran 
   path:""
   css_class:""
   number:""
-  filename:"15_57.png"
+  filename:"15_58.png"
   alt:"AMsi - Ir a Configuración"
 %}
 
@@ -90,7 +90,7 @@ Los componentes de la ventana de Configuración General son los que se muestran 
   path:""
   css_class:""
   number:""
-  filename:"15_58.png"
+  filename:"15_59.png"
   alt:"AMsi - General"
 %}
 
@@ -112,7 +112,7 @@ En esta ventana se configuran los campos que serán exigidos en la sección Dato
   path:""
   css_class:""
   number:""
-  filename:"15_59.png"
+  filename:"15_60.png"
   alt:"AMsi - Información Solicitante"
 %}
 
@@ -136,7 +136,7 @@ En esta ventana se configuran los campos que serán exigidos en la sección Serv
   path:""
   css_class:""
   number:""
-  filename:"15_60.png"
+  filename:"15_61.png"
   alt:"AMsi - Formulario Servicio Solicitado"
 %}
 
@@ -160,7 +160,7 @@ En esta ventana se configuran las opciones correspondientes para el campo de Act
   path:""
   css_class:""
   number:""
-  filename:"15_61.png"
+  filename:"15_62.png"
   alt:"AMsi - Identificar Activo"
 %}
 
@@ -180,7 +180,7 @@ En esta ventana se establece el Usuario y Contraseña del Administrador del  **A
   path:""
   css_class:""
   number:""
-  filename:"15_62.png"
+  filename:"15_63.png"
   alt:"AMsi - Seguridad"
 %}
 
@@ -194,7 +194,7 @@ En esta ventana se establece el Usuario y Contraseña del Administrador del  **A
   path:""
   css_class:""
   number:""
-  filename:"15_63.png"
+  filename:"15_64.png"
   alt:"AMsi - Configuración"
 %}
 

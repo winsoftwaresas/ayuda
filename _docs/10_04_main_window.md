@@ -821,6 +821,16 @@ En la gráfica anterior, se aprecian sus componentes y sus respectivos contenido
 **Exportar Todos los Registros:** Esta opción exporta todas las OT, SS y PA existentes en la base de datos, sin importar cualquier subgrupo activo.
 Luego de escoger una de las opciones anteriores, en la parte inferior aparece seleccionado por defecto el recuadro <a class="btn white"><span class="mdi mdi-checkbox-blank-outline"></span> exportar todos los campos</a> pero si se prefiere uno o varios, se debe des-seleccionar y a continuación hacer clic en los recuadros a exportar, una vez elegida la información, se da clic en el botón inferior <a class="btn white">exportar</a> el cual genera un archivo de Excel que se descarga automáticamente. El objetivo de esta exportación es llevar toda la información de las OT, SS y PA a un archivo plano, para luego ser analizadas.
 
+Dentro de los campos disponibles para seleccionar en la exportación también se incluyen las cinco respuestas de la evaluación del servicio (**Respuesta de Eval. 1**, **Respuesta de Eval. 2**, **Respuesta de Eval. 3**, **Respuesta de Eval. 4** y **Respuesta de Eval. 5**), lo que permite incorporar el detalle de las evaluaciones realizadas por los solicitantes en los reportes, indicadores de satisfacción e informes de gestión.
+
+{% set_image
+  path:""
+  css_class:""
+  number:""
+  filename:"10_62.png"
+  alt:"Historia - Campos de Respuesta de Evaluación en Exportar"
+%}
+
 ## Servicios
 
 ### Reportes

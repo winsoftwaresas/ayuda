@@ -1,5 +1,20 @@
 # Changelog page source
 
+- title: AM4G Version 1.9
+  number: "1.9"
+  label: STABLE
+  date: October 01, 2026
+  list:
+   - En el módulo AMsi, se implementa una validación al crear solicitudes para alertar si ya existe un registro asociado al mismo activo y centro de costo, solicitando confirmación antes de continuar.
+   - En el módulo AMsi, se implementa la transferencia automática de la evaluación del servicio y los comentarios de la Orden de Trabajo hacia la Solicitud de Servicio cuando la orden es enviada a Historia.
+   - En el módulo de Infraestructura, se crea la tabla Rangos SCADA para definir valores mínimos y máximos permitidos por activo y característica, validando automáticamente las lecturas provenientes de SCADA.
+   - En el módulo de Programas, se incorporan los submódulos Programar Rondas y Proyectar Rondas, con cronograma visual, exportación a Excel y reporte PRD-PRYAMD (Resumen de Proyección de Rondas).
+   - En el módulo de Órdenes de Trabajo, se incorpora el submódulo Cronograma de OT con diagrama de Gantt por tipo de mantenimiento, exportación a Excel y configuración de columna adicional (Serial, Activo Fijo o Alias) desde Administración.
+   - En el módulo de Órdenes de Trabajo, se incorporan los submódulos Rondas (ejecución de actividades y firmas digitales) y Generar Rondas (análisis, reporte previo y generación masiva).
+   - En el módulo de Almacén, se incorpora el Dashboard de Inventario en Power BI para consultar y filtrar el inventario de repuestos conectado a AM4G.
+   - En el módulo de Historia, se adicionan los campos Respuesta de Eval. 1 a Respuesta de Eval. 5 al exportador de datos.
+   - Se desarrolla la primera versión (Programa Beta) del módulo AM-IA con inteligencia artificial, incorporando el Informe de Evaluación de Responsable y el Informe de Evaluación Tecnológica de Activos.
+
 - title: AM4G Version 1.8
   number: "1.8"
   label: STABLE

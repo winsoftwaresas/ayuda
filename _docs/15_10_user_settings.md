@@ -24,7 +24,7 @@ Una vez ingrese por medio del Usuario Administrador, dar clic en **Administrar U
   path:""
   css_class:""
   number:""
-  filename:"15_64.png"
+  filename:"15_65.png"
   alt:"AMsi - Ir a Administrar Usuarios"
 %}
 
@@ -34,7 +34,7 @@ Una vez ingrese por medio del Usuario Administrador, dar clic en **Administrar U
   path:""
   css_class:""
   number:""
-  filename:"15_65.png"
+  filename:"15_66.png"
   alt:"AMsi - Visor Administrar Usuarios"
 %}
 
@@ -58,7 +58,7 @@ En  la  parte inferior  derecha de esta ventana se observan también varios enla
   path:""
   css_class:""
   number:""
-  filename:"15_66.png"
+  filename:"15_67.png"
   alt:"AMsi - Visor Administrar Usuarios"
 %}
 
@@ -85,7 +85,7 @@ Para salir de la ventana Detalle se puede dar clic en la parte de afuera de esta
   path:""
   css_class:""
   number:""
-  filename:"15_67.png"
+  filename:"15_68.png"
   alt:"AMsi - Detalle Usuario"
 %}
 
@@ -123,7 +123,7 @@ Todos los campos marcados con asterisco (*) son de carácter obligatorio.
   path:""
   css_class:""
   number:""
-  filename:"15_68.png"
+  filename:"15_69.png"
   alt:"AMsi - Elegir Compañía"
 %}
 
@@ -137,7 +137,7 @@ Para asociar varios Centros de Costo, se presiona la tecla “Shift” sostenido
   path:""
   css_class:""
   number:""
-  filename:"15_69.png"
+  filename:"15_70.png"
   alt:"AMsi - Asociar/Desasociar Centros de Costo"
 %}
 
@@ -151,7 +151,7 @@ Cuando se tiene la parametrización de Relacionar Usuarios por **Compañía** el
   path:""
   css_class:""
   number:""
-  filename:"15_70.png"
+  filename:"15_71.png"
   alt:"AMsi - Asociar/Desasociar Compañías"
 %}
 

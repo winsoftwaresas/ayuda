@@ -308,12 +308,22 @@ Dato a ingresar: https://am.winsoftware.com.co:28063/AM4G/
 
 **Transferir a Gasto Real el Presupuesto al momento de aprobarse:** Parametrización que habilita/inhabilita transferencia del gasto real al presupuesto al momento de aprobarse.
 
+**¿Agregar columna adicional en el Cronograma de Órdenes?:** Parametrización que permite mostrar una columna adicional en el **Cronograma de OT** con uno de los siguientes campos del activo: **Serial**, **Activo Fijo** o **Alias**. Si se marca **Sí**, se debe elegir el campo en la lista **Columna** y dar clic en **Actualizar**; si se marca **No**, el cronograma no mostrará la columna adicional.
+
 {% set_image
   path:""
   css_class:""
   number:""
   filename:"17_16.png"
   alt:"Valores por defecto, Órdenes"
+%}
+
+{% set_image
+  path:""
+  css_class:""
+  number:""
+  filename:"17_29.png"
+  alt:"Parámetro columna adicional en el Cronograma de Órdenes"
 %}
 
 ## Notificaciones

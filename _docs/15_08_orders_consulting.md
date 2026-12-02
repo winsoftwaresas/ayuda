@@ -17,7 +17,7 @@ Esta transacción trae el listado de las OT que ha realizado el usuario solicita
   path:""
   css_class:""
   number:""
-  filename:"15_49.png"
+  filename:"15_50.png"
   alt:"AMsi - Consultar Mis Ordenes"
 %}
 
@@ -31,7 +31,7 @@ Sin embargo, es posible hacer Subgrupos  a través del ícono de triángulo inve
   path:""
   css_class:""
   number:""
-  filename:"15_50.png"
+  filename:"15_51.png"
   alt:"AMsi - Ir a Subgrupos"
 %}
 
@@ -43,7 +43,7 @@ Una vez dado un clic sobre el ícono de subgrupos <span class="mdi mdi-filter-va
   path:""
   css_class:""
   number:""
-  filename:"15_51.png"
+  filename:"15_52.png"
   alt:"AMsi - Subgrupo Órdenes"
 %}
 
@@ -81,7 +81,7 @@ Para realizar la consulta de una OT, basta con dar clic a uno de los registros l
   path:""
   css_class:""
   number:""
-  filename:"15_52.png"
+  filename:"15_53.png"
   alt:"AMsi - Detalle de la Orden"
 %}
 
@@ -135,7 +135,7 @@ Estos campos solo son manipulados por los encargados del área de mantenimiento 
   path:""
   css_class:""
   number:""
-  filename:"15_53.png"
+  filename:"15_54.png"
   alt:"AMsi - Agregar Comentarios"
 %}
 

@@ -44,3 +44,5 @@ A continuación se describen brevemente los campos que componen el registro:
 **Sub CC:** En este campo se muestra el código del Sub CC que está relacionado al Centro de Costo definido en el campo anterior.
 
 **Estado:** Es un campo que muestra un valor de los predefinidos, Activo o Inactivo que refleja el estado de ese Responsable ante el aplicativo mediante un switch.
+
+> **Nota (AM-IA):** Desde la ventana **Detalle del Responsable** también es posible generar el [Informe de Evaluación de Responsable con AM-IA](/docs/18_02_responsible_evaluation/) para analizar su gestión histórica, carga de trabajo, productividad y calidad del servicio.

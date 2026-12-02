@@ -17,7 +17,7 @@ Es posible realizar la Evaluación del Servicio únicamente a todas las SS/OT qu
   path:""
   css_class:""
   number:""
-  filename:"15_30.png"
+  filename:"15_31.png"
   alt:"Evaluar Servicio"
 %}
 
@@ -27,8 +27,8 @@ Una vez guardada la evaluación del servicio, se muestra un mensaje de confirmac
   path:""
   css_class:""
   number:""
-  filename:"15_31.png"
+  filename:"15_32.png"
   alt:"Mensaje confirmación Evaluación del Servicio"
 %}
 
-> **Nota:** Las SS que se hayan **Cerrado con OT (CO)**, poseen un link en color azul que conduce a la OT, una vez que ésta tenga el estado **Cerrada Ejecutada** puede evaluarse. 
+> **Nota:** Las SS que se hayan **Cerrado con OT (CO)**, poseen un link en color azul que conduce a la OT, una vez que ésta tenga el estado **Cerrada Ejecutada** puede evaluarse. Cuando la Orden de Trabajo es enviada a **Historia**, la evaluación del servicio y los comentarios registrados en la OT se transfieren automáticamente a la Solicitud de Servicio asociada para que puedan consultarse directamente desde **AMsi**. 

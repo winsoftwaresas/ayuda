@@ -22,6 +22,7 @@
 
   img, table, figure {
       page-break-inside: avoid;
+      break-inside: avoid;
     }
 
   p, h2, h3 {
@@ -47,8 +48,8 @@
 }
 
 @page {
-  margin-top: 65px;
-  margin-bottom: 50px;
-  margin-left: 25px;
-  margin-right: 25px;
+  margin-top: 2.6cm;
+  margin-bottom: 2.2cm;
+  margin-left: 1.8cm;
+  margin-right: 1.8cm;
 }

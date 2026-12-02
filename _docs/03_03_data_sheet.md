@@ -53,3 +53,5 @@ Otro ejemplo, en forma alterna, cuando se trata de un Activo/Equipo que no traba
 
 De respaldo, **AM** posibilita definir un Estándar de Planeación, que es un dato promedio del trabajo realizado por ese Activo en una Unidad de Tiempo, y que se debería ser definido para el mes. Este dato se establece con base en registros históricos o estadísticos del desempeño del Activo. Este dato es utilizado por el Módulo de Programas de Mantenimiento, cuando debe realizar una proyección hacia el futuro.
 
+> **Nota (AM-IA):** Desde la ventana **Detalle de Activos** también es posible generar el [Informe de Evaluación Tecnológica de Activos con AM-IA](/docs/18_03_asset_technology_evaluation/) para analizar el ciclo de vida, los costos de mantenimiento, la depreciación y los riesgos del equipo.
+

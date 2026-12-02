@@ -30,7 +30,7 @@ Ingrese a **AMsi** y elija la opción **Crear Nueva Orden**.
   path:""
   css_class:""
   number:""
-  filename:"15_32.png"
+  filename:"15_33.png"
   alt:"Crear Nueva Orden"
 %}
 
@@ -46,7 +46,7 @@ Una vez ingresados los datos del solicitante de manera correcta en el botón del
   path:""
   css_class:""
   number:""
-  filename:"15_33.png"
+  filename:"15_34.png"
   alt:"Ventana Creación OT"
 %}
 
@@ -102,7 +102,7 @@ Una vez enviada la OT, el sistema muestra un mensaje de notificación de registr
   path:""
   css_class:""
   number:""
-  filename:"15_34.png"
+  filename:"15_35.png"
   alt:"Mensaje registro OT"
 %}
 
@@ -122,7 +122,7 @@ Para ingresar multimedia se debe dar doble clic sobre una de las tres carpetas.
   path:""
   css_class:""
   number:""
-  filename:"15_35.png"
+  filename:"15_36.png"
   alt:"Ir a Multimedia"
 %}
 
@@ -132,7 +132,7 @@ Se debe dar clic al botón <span class="mdi mdi-cloud-upload icon white"></span>
   path:""
   css_class:""
   number:""
-  filename:"15_36.png"
+  filename:"15_37.png"
   alt:"Multimedia"
 %}
 
@@ -140,7 +140,7 @@ Se debe dar clic al botón <span class="mdi mdi-cloud-upload icon white"></span>
   path:""
   css_class:""
   number:""
-  filename:"15_37.png"
+  filename:"15_38.png"
   alt:"Explorador Archivos"
 %}
 
@@ -150,7 +150,7 @@ Una vez elegido el archivo a adjuntar puede asignarse un nombre opcional en el e
   path:""
   css_class:""
   number:""
-  filename:"15_38.png"
+  filename:"15_39.png"
   alt:"Nombrar archivo"
 %}
 
@@ -160,7 +160,7 @@ Luego se debe dar clic en el botón <a class="btn white">subir archivo</a>  y el
   path:""
   css_class:""
   number:""
-  filename:"15_39.png"
+  filename:"15_40.png"
   alt:"Mensaje Alerta Multimedia"
 %}
 
@@ -174,7 +174,7 @@ Una vez ingrese a **AMsi** elija la opción **Crear Nueva Orden**, se visualiza 
   path:""
   css_class:""
   number:""
-  filename:"15_40.png"
+  filename:"15_41.png"
   alt:"Formulario OT"
 %}
 
@@ -211,7 +211,7 @@ Para seleccionar el Activo diríjase al botón dando un clic <span class="mdi md
   path:""
   css_class:""
   number:""
-  filename:"15_41.png"
+  filename:"15_42.png"
   alt:"Asociar Activo/Equipo a la OT"
 %}
 
@@ -223,7 +223,7 @@ Para seleccionar el Activo dar doble clic sobre el registro sombreado en verde. 
   path:""
   css_class:""
   number:""
-  filename:"15_42.png"
+  filename:"15_43.png"
   alt:"Formulario correctamente diligenciado"
 %}
 
@@ -239,7 +239,7 @@ Después se habilitan las siguientes opciones:
   path:""
   css_class:""
   number:""
-  filename:"15_43.png"
+  filename:"15_44.png"
   alt:"Envío de OT"
 %}
 
@@ -251,7 +251,7 @@ Para ingresar multimedia se debe dar doble clic sobre una de las tres carpetas:
   path:""
   css_class:""
   number:""
-  filename:"15_44.png"
+  filename:"15_45.png"
   alt:"Multimedia"
 %}
 
@@ -261,7 +261,7 @@ Luego, dar clic al botón <span class="mdi mdi-cloud-upload icon white"></span> 
   path:""
   css_class:""
   number:""
-  filename:"15_45.png"
+  filename:"15_46.png"
   alt:"AMsi - Explorador de archivos"
 %}
 
@@ -269,7 +269,7 @@ Luego, dar clic al botón <span class="mdi mdi-cloud-upload icon white"></span> 
   path:""
   css_class:""
   number:""
-  filename:"15_46.png"
+  filename:"15_47.png"
   alt:"AMsi - Subir archivo"
 %}
 
@@ -279,7 +279,7 @@ Después de adjuntar el archivo puede asignarse un nombre opcional para hacer re
   path:""
   css_class:""
   number:""
-  filename:"15_47.png"
+  filename:"15_48.png"
   alt:"Mensaje Alerta OT"
 %}
 
@@ -289,7 +289,7 @@ Luego, dar clic en el botón <a class="btn black">Subir archivo</a> y el sistema
   path:""
   css_class:""
   number:""
-  filename:"15_48.png"
+  filename:"15_49.png"
   alt:"Mensaje registro OT"
 %}
 

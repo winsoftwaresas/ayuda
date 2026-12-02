@@ -17,7 +17,7 @@ media: "../../assets/images/docs/"
   path:""
   css_class:""
   number:""
-  filename:"15_71.png"
+  filename:"15_72.png"
   alt:"AMsi - Exportar SS/OT"
 %}
 
@@ -31,7 +31,7 @@ Para efectuar este proceso, dar clic en Exportar <span class="mdi mdi-download">
   path:""
   css_class:""
   number:""
-  filename:"15_72.png"
+  filename:"15_73.png"
   alt:"AMsi - Exportar SS"
 %}
 
@@ -41,7 +41,7 @@ Para efectuar este proceso, dar clic en Exportar <span class="mdi mdi-download">
   path:""
   css_class:""
   number:""
-  filename:"15_73.png"
+  filename:"15_74.png"
   alt:"AMsi - Exportar OT"
 %}
 

@@ -345,7 +345,7 @@ Luego, dar clic en el botón <a class="btn white">Subir Archivo</a> y el sistema
 
 **<span class="mdi mdi-exit-to-app"></span>:** Este botón  permite salir de la aplicación **AMsi**.
 
-### _Validación Solicitudes Duplicadas_
+### Validación Solicitudes Duplicadas
 
 El módulo **AMsi** identifica posibles solicitudes duplicadas. Al intentar crear una nueva solicitud, el sistema verifica si ya existe un registro asociado al mismo activo y centro de costos.
 

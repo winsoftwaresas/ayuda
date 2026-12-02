@@ -33,7 +33,7 @@ Inicialmente cuando un usuario ingresa a la opción **Consultar Mis Solicitudes*
   path:""
   css_class:""
   number:""
-  filename:"15_26.png"
+  filename:"15_27.png"
   alt:"Ir a Subgrupos"
 %}
 
@@ -45,7 +45,7 @@ Una vez dado   ícono de subgrupo <span class="mdi mdi-filter-variant"></span>, 
   path:""
   css_class:""
   number:""
-  filename:"15_27.png"
+  filename:"15_28.png"
   alt:"Subgrupos"
 %}
 
@@ -86,7 +86,7 @@ Para realizar la consulta de una SS, basta con dar clic a uno de los registros d
   path:""
   css_class:""
   number:""
-  filename:"15_28.png"
+  filename:"15_29.png"
   alt:"Ventana Detalle de la SS"
 %}
 
@@ -140,6 +140,20 @@ Estos campos solo son manipulados por los encargados del área de mantenimiento 
   path:""
   css_class:""
   number:""
-  filename:"15_29.png"
+  filename:"15_30.png"
   alt:"Ventana Detalle de la SS (Comentarios)"
+%}
+
+### Transferencia automática de evaluación y comentarios desde la Orden de Trabajo
+
+Cuando una Orden de Trabajo originada desde una Solicitud de Servicio es enviada a **Historia**, el sistema transfiere automáticamente la evaluación del servicio y los comentarios registrados en la Orden de Trabajo hacia la Solicitud de Servicio asociada.
+
+De esta manera, los solicitantes pueden consultar directamente desde **AMsi** la evaluación realizada al servicio prestado, así como los comentarios y observaciones registrados durante la ejecución de la Orden de Trabajo, fortaleciendo la trazabilidad y visibilidad sobre la atención brindada.
+
+{% set_image
+  path:""
+  css_class:""
+  number:""
+  filename:"15_75.png"
+  alt:"Transferencia automática de evaluación y comentarios de OT a SS en AMsi"
 %}

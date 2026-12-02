@@ -41,8 +41,9 @@
   - 02_31_status
   - 02_32_fuel
   - 02_33_residues
-  - 02_34_export
-  - 02_35_reports
+  - 02_34_scada
+  - 02_35_export
+  - 02_36_reports
 
 - title: Activos
   docs:
@@ -66,6 +67,7 @@
   - 04_06_transactions
   - 04_07_export
   - 04_08_reports
+  - 04_09_inventory_dashboard_power_bi
   
 - title: Kárdex
   docs:
@@ -110,6 +112,9 @@
   - 09_06_transactions
   - 09_07_export
   - 09_08_reports
+  - 09_09_work_order_schedule
+  - 09_10_rounds
+  - 09_11_generate_rounds
 
 - title: Historia de mantenimiento
   docs:
@@ -125,6 +130,8 @@
   - 11_02_basic_concepts
   - 11_03_main_window
   - 11_04_services
+  - 11_05_schedule_rounds
+  - 11_06_project_rounds
 
 - title: Historia Archivada
   docs:
@@ -171,3 +178,9 @@
   - 17_02_default_values
   - 17_03_users
   - 17_04_list_of_reports
+
+- title: AM-IA
+  docs:
+  - 18_01_introduction
+  - 18_02_responsible_evaluation
+  - 18_03_asset_technology_evaluation

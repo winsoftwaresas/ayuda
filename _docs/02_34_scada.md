@@ -9,9 +9,9 @@ media: "../../assets/images/docs/"
 
 La tabla **Rangos SCADA**, que permite asociar un activo con una característica específica y establecer los valores mínimo y máximo permitidos para las lecturas provenientes del sistema SCADA. Estos parámetros se administran directamente desde el módulo de Infraestructura y pueden configurarse de manera independiente para cada activo y característica monitoreada.
 
-Esta funcionalidad permite validar automáticamente las lecturas recibidas desde SCADA, evitando el registro de datos atípicos o no representativos cuando los equipos se encuentran apagados, en mantenimiento o fuera de operación. De esta manera, se conserva la confiabilidad de la información histórica y se mejora la calidad de los datos utilizados en los procesos de análisis, monitoreo y toma de decisiones.s <a class="btn cl-white bg-blue px-3">Rangos Scada</a>.
+Esta funcionalidad permite validar automáticamente las lecturas recibidas desde SCADA, evitando el registro de datos atípicos o no representativos cuando los equipos se encuentran apagados, en mantenimiento o fuera de operación. De esta manera, se conserva la confiabilidad de la información histórica y se mejora la calidad de los datos utilizados en los procesos de análisis, monitoreo y toma de decisiones.
 
-Para ingresar, dar un clic sobre la siguiente tabla, que conlleva a la ventana visor:
+Para ingresar, dar un clic sobre la opción <a class="btn cl-white bg-blue px-3">Rangos Scada</a>, que conlleva a la ventana visor:
 
 {% set_image
   path:""
@@ -30,7 +30,7 @@ Para ingresar, dar un clic sobre la siguiente tabla, que conlleva a la ventana v
   alt:"Tabla Rangos Scada"
 %}
 
-El usuario puede configurar o crear aquellas caracteristicas selesccionado el activo en relación y los valores minimo y maximo, a través del botón <a class="btn cl-blue bg-white px-3"> NUEVO</a>.
+El usuario puede configurar o crear las características seleccionando el activo correspondiente y los valores mínimo y máximo, a través del botón <a class="btn cl-blue bg-white px-3"> NUEVO</a>.
 
 {% set_image
   path:""
@@ -40,4 +40,4 @@ El usuario puede configurar o crear aquellas caracteristicas selesccionado el ac
   alt:"Detalle Tabla Rangos Scada"
 %}
 
-De igual forma es posible actualizar información a través del botón <a class="btn blue">ACTUALIZAR <span class="mdi mdi-pencil"></span></a>:
+De igual forma es posible actualizar información a través del botón <a class="btn blue">ACTUALIZAR <span class="mdi mdi-pencil"></span></a>.
